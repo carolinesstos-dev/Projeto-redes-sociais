@@ -12,15 +12,22 @@
             padding: 0px;
         }
 
-        body {
-            width: 100vw;
-            height: 100vh;
-            background: rgb(214, 196, 196) url('tela-home.jpg') no-repeat;
+        body, html {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
             background-size: cover;
         }
 
+        img {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            display: block;
+        }
 
     </style>
-    
+    <img id="imagem" src="tela-home.jpg" alt="tela">
 </body>
+
 </html>
